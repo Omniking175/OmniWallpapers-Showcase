@@ -27,3 +27,8 @@ I added more and more wallpapers of my in it hope you guys like all my wallpaper
 also you can download the wallpapers if you like some of them.
 
 hope you guys like my new wallpapers 😁.
+
+
+update: you everyone I added new real life wallpapers in OmniShowcase and change the placeholders of wallpapers.
+
+hope you guys like it.
